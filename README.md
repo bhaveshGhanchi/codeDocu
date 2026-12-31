@@ -4,6 +4,8 @@ codeDocu is an experiment to generate docstrings for code from inside VS Code.
 
 I built it to see how far a small fine-tuned model could go in explaining functions and writing documentation that a developer would actually keep.
 
+![codeDocu architecture](docs/assets/architecture.svg)
+
 ## What is in this repo
 
 - VS Code extension code for the "Generate Docstring for Code" command
