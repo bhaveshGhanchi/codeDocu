@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">codeDocu architecture</title>
+<desc id="desc">VS Code command sends selected code to a fine-tuned model and returns a generated docstring for the developer to edit or keep. Experiment, not actively maintained.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111827"/></linearGradient>
+<marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#60a5fa"/></marker>
+<marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#34d399"/></marker>
+<style>
+text{font-family:Inter,Segoe UI,Ubuntu,sans-serif}.h{font-size:42px;font-weight:700;fill:#f8fafc}.sub{font-size:20px;fill:#94a3b8}.box{fill:#111827;stroke:#334155;stroke-width:2}.bt{font-size:25px;font-weight:700;fill:#f8fafc}.bs{font-size:18px;fill:#cbd5e1}.small{font-size:16px;fill:#94a3b8}.label{font-size:17px;font-weight:600;fill:#93c5fd}
+</style>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="60" y="72" class="h">codeDocu</text>
+<text x="60" y="108" class="sub">Generate a first-draft docstring inside VS Code</text>
+<rect x="880" y="38" width="260" height="44" rx="22" fill="#451a03" stroke="#f59e0b"/>
+<text x="1010" y="67" text-anchor="middle" font-size="17" font-weight="700" fill="#fbbf24">EXPERIMENT · NOT MAINTAINED</text>
+
+<!-- flow boxes -->
+<g>
+<rect x="60" y="210" width="220" height="150" rx="18" class="box"/>
+<text x="170" y="258" text-anchor="middle" class="bt">VS Code</text>
+<text x="170" y="292" text-anchor="middle" class="bs">Generate Docstring</text>
+<text x="170" y="320" text-anchor="middle" class="bs">command</text>
+
+<rect x="350" y="210" width="220" height="150" rx="18" class="box"/>
+<text x="460" y="258" text-anchor="middle" class="bt">Selected code</text>
+<text x="460" y="292" text-anchor="middle" class="bs">function or block</text>
+<text x="460" y="320" text-anchor="middle" class="bs">sent as context</text>
+
+<rect x="640" y="210" width="220" height="150" rx="18" fill="#172554" stroke="#3b82f6" stroke-width="2"/>
+<text x="750" y="258" text-anchor="middle" class="bt">Fine-tuned model</text>
+<text x="750" y="292" text-anchor="middle" class="bs">model-hosting</text>
+<text x="750" y="320" text-anchor="middle" class="bs">scripts</text>
+
+<rect x="930" y="210" width="210" height="150" rx="18" fill="#052e16" stroke="#22c55e" stroke-width="2"/>
+<text x="1035" y="258" text-anchor="middle" class="bt">Docstring</text>
+<text x="1035" y="292" text-anchor="middle" class="bs">generated draft</text>
+<text x="1035" y="320" text-anchor="middle" class="bs">inserted in editor</text>
+</g>
+<g stroke="#60a5fa" stroke-width="4" fill="none">
+<path d="M280 285 H340" marker-end="url(#arrow)"/>
+<path d="M570 285 H630" marker-end="url(#arrow)"/>
+<path d="M860 285 H920" marker-end="url(#arrow)"/>
+</g>
+
+<!-- developer loop -->
+<rect x="640" y="455" width="500" height="105" rx="18" class="box"/>
+<text x="890" y="498" text-anchor="middle" class="bt">Developer reviews</text>
+<text x="890" y="532" text-anchor="middle" class="bs">edit, keep, or discard the draft</text>
+<path d="M1035 360 V445" stroke="#34d399" stroke-width="4" fill="none" marker-end="url(#arrowGreen)"/>
+<text x="1060" y="415" class="label" fill="#6ee7b7">human decides</text>
+
+<!-- experiments -->
+<rect x="60" y="455" width="500" height="105" rx="18" fill="#1e1b4b" stroke="#6366f1" stroke-width="2"/>
+<text x="310" y="498" text-anchor="middle" class="bt">Notebook experiments</text>
+<text x="310" y="532" text-anchor="middle" class="bs">fine-tuning data, training, evaluation</text>
+<path d="M560 508 C650 508 680 400 715 368" stroke="#818cf8" stroke-width="3" stroke-dasharray="8 7" fill="none" marker-end="url(#arrow)"/>
+<text x="585" y="440" class="small">trains / informs</text>
+
+<text x="60" y="628" class="small">Idea: lower the friction of documenting code by drafting it where developers already work.</text>
+</svg>
